@@ -41,3 +41,16 @@ like the challenge ghosts.
 
 The changes target the tested Ubisoft Connect executable. Other executable
 revisions, including Steam, have not been verified.
+
+### How do i see someone's ghost in an invasion level?
+
+Currently you only see your ghost, and the one of the player after your score.
+If the player after you doesnt have a ghost (mabye because of the different platform, or no ghost submitted with the mod) you will only see your ghost.
+
+
+## Authors
+
+- [@kik](https://www.github.com/kikMine0)
+- [@Kaan](https://github.com/kaanreal) & @Sneaky
+
+
