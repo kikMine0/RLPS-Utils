@@ -47,6 +47,10 @@ revisions, including Steam, have not been verified.
 Currently you only see your ghost, and the one of the player after your score.
 If the player after you doesnt have a ghost (mabye because of the different platform, or no ghost submitted with the mod) you will only see your ghost.
 
+### Why does it crash when i start it?
+
+Currently the steam version **is not supported**, and i do not provide support to pirated versions of the game.
+
 
 ## Authors
 
