@@ -8,6 +8,11 @@ A small quality-of-life mod for the [Rayman Legends Private Servers](https://rlp
 - Original console VIP and DEV emblems in the PC interface, with console-style
   badge positioning and scrolling names. RLPS custom name colors are preserved.
   This is a client-side visual change, inspired by 2sneaky's icon patch.
+- Ghosts in Invasion levels, also the ones added by level mods: your personal best
+  and the next faster player on the leaderboard race with you (only your own ghost
+  if you are first). Your run is
+  uploaded when you finish it, and Retry downloads the ghosts again. Dark Rayman
+  levels work too.
 
 ## Installation
 
@@ -29,5 +34,23 @@ friend-list patches and for console-style emblem rendering. The emblem code
 only changes local presentation; it does not change server-assigned roles,
 player identity, scores or networking.
 
+The Invasion ghosts add about 1.8 KB of code in unused space of the executable,
+and the executable is set to load at its fixed address because that code uses
+absolute addresses. Ghosts are uploaded to and downloaded from the RLPS server
+like the challenge ghosts.
+
 The changes target the tested Ubisoft Connect executable. Other executable
 revisions, including Steam, have not been verified.
+
+### How do i see someone's ghost in an invasion level?
+
+Currently you only see your ghost, and the one of the player after your score.
+If the player after you doesnt have a ghost (mabye because of the different platform, or no ghost submitted with the mod) you will only see your ghost.
+
+
+## Authors
+
+- [@kik](https://www.github.com/kikMine0)
+- [@Kaan](https://github.com/kaanreal) & @Sneaky
+
+
