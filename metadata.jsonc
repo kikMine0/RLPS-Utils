@@ -32,10 +32,15 @@
 
     // The current version. It must be in the format of "Major.Minor.Revision" where each value is a number. This is used for update checks,
     // so make sure to update this whenever you update the mod!
-    "version": "1.2.0",
+    "version": "1.2.1",
 
     // Optionally keep a changelog here for the different versions of your mod. The versions are in descending order, so start with the latest.
     "changelog": [
+        {
+            "version": "1.2.1",
+            "date": "2026-12-17",
+            "description": "VIP and DEV emblems in their real colors (were blue); the VIP emblem replaces the Uplay unit icon, so it shows on every VIP name in every screen."
+        },
         {
             "version": "1.2.0",
             "date": "2026-12-16",
