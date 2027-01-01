@@ -16,7 +16,10 @@ A small quality-of-life mod for the [Rayman Legends Private Servers](https://rlp
 
 ## Installation
 
-Download the latest .zip from the [releases](https://github.com/kikMine0/RLPS-Utils/releases).
+Download the latest .zip from the [releases](https://github.com/kikMine0/RLPS-Utils/releases):
+`RLPS-Utils-<version>.zip` for Ubisoft Connect, `RLPS-Utils-<version>-steam.zip` for Steam.
+Each one only works with its own game executable. Mods that replace the executable with the
+Ubisoft Connect one (such as DRM Removal) do not work together with the Steam .zip.
 
 Open [Rayman Control Panel](https://github.com/RayCarrot/RaymanControlPanel), select
 Rayman Legends, click **Manage mods**, then **Install from file** and choose the
@@ -39,8 +42,9 @@ and the executable is set to load at its fixed address because that code uses
 absolute addresses. Ghosts are uploaded to and downloaded from the RLPS server
 like the challenge ghosts.
 
-The changes target the tested Ubisoft Connect executable. Other executable
-revisions, including Steam, have not been verified.
+The changes target the Ubisoft Connect and Steam executables of version 1.3.140380, each
+with its own .zip. The Steam one has had less testing. Other executable revisions have not
+been verified.
 
 ### How do i see someone's ghost in an invasion level?
 
@@ -49,7 +53,8 @@ If the player after you doesnt have a ghost (mabye because of the different plat
 
 ### Why does it crash when i start it?
 
-Currently the steam version **is not supported**, and i do not provide support to pirated versions of the game.
+Check that you installed the .zip made for your version (Ubisoft Connect or Steam, see Installation).
+The Steam version is **tested but not fully supported**, and i do not provide support to pirated versions of the game.
 
 
 ## Authors
